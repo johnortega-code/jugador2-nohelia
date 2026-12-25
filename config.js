@@ -30,9 +30,9 @@ window.GAME_CONFIG = {
 
   // Recuerdos tipo polaroid. Cambia photo por tus propias imágenes.
   memories: [
-    { photo: "", title: "Primer beso", text: "Ese momento que convirtió un día normal en uno inolvidable." },
-    { photo: "", title: "Nuestra primera cita", text: "El comienzo de tantas historias que todavía nos quedan por vivir." },
-    { photo: "", title: "Nuestro lugar favorito", text: "Un lugar especial porque lo importante siempre ha sido estar juntos." }
+    { photo: "assets/primer-beso.jpeg", title: "Primer beso", text: "Ese momento que convirtió un día normal en uno inolvidable." },
+    { photo: "assets/primera-cita.jpeg", title: "Nuestra primera cita", text: "El comienzo de tantas historias que todavía nos quedan por vivir." },
+    { photo: "assets/lugar-favorito.jpeg", title: "Nuestro lugar favorito", text: "Un lugar especial porque lo importante siempre ha sido estar juntos." }
   ],
 
   // Pregunta del quiz: la primera opción es la correcta.
@@ -44,7 +44,7 @@ window.GAME_CONFIG = {
 
   // Imagen que se revela al raspar. Puede ser URL o ruta local.
   scratch: {
-    photo: "",
+    photo: "assets/raspa-foto.jpeg",
     title: "¡Un recuerdo escondido!",
     hint: "Desliza tu dedo para descubrir la sorpresa."
   },
