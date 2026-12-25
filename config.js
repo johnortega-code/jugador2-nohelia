@@ -30,9 +30,9 @@ window.GAME_CONFIG = {
 
   // Recuerdos tipo polaroid. Cambia photo por tus propias imágenes.
   memories: [
-    { photo: "assets/primer-beso.jpeg", title: "Primer beso", text: "Ese momento que convirtió un día normal en uno inolvidable." },
-    { photo: "assets/primera-cita.jpeg", title: "Nuestra primera cita", text: "El comienzo de tantas historias que todavía nos quedan por vivir." },
-    { photo: "assets/lugar-favorito.jpeg", title: "Nuestro lugar favorito", text: "Un lugar especial porque lo importante siempre ha sido estar juntos." }
+    { photo: "assets/primer-beso.jpeg", title: "Primer beso", text: "Empezó con nervios por la iglesia y terminó conmigo embobado; repetiría ese beso mil veces" },
+    { photo: "assets/primera-cita.jpeg", title: "Nuestra segunda cita", text: "Creo que fue la segunda vez que te pedí una foto en una mini cita; me encantó compartir ese momento y verte comer" },
+    { photo: "assets/lugar-favorito.jpeg", title: "Nuestro lugar favorito", text: "Lo prohibido nos emociona 🙈, me diste el valor de conocer a tus padres y la paz de estar contigo es lo que más me llena" }
   ],
 
   // Pregunta del quiz: la primera opción es la correcta.
@@ -57,11 +57,11 @@ window.GAME_CONFIG = {
   },
 
   // Carta final: máximo 420 caracteres. Se escribe letra por letra.
-  finalLetter: "No importa cuántos niveles aparezcan en el camino: quiero seguir eligiéndote, aprendiendo contigo y creando recuerdos a tu lado. Gracias por ser mi persona favorita. Te quiero, Nohelia. ❤️",
+  finalLetter: "Gracias por ser mi lugar feliz, mi cómplice y mi mejor plan. Entre lo tierno y lo prohibido, la paz que me das es lo que más cuido. Sigamos ganando cada nivel juntos, Te quiero mucho Nohelia ❤️ ❤️",
 
   // Pregunta sorpresa y botones de respuesta.
   surprise: {
-    question: "¿Quieres seguir escribiendo esta historia conmigo?",
+    question: "¿Antes de casarnos, te gustaría organizar conmigo un viaje?",
     yes: "¡Sí, siempre! ❤️",
     maybe: "¡Obvio que sí! ✨",
     no: "Necesito otro nivel 😜"
